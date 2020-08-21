@@ -1,5 +1,7 @@
 ## Calling an icon
 
+You can see the complete `code` list at [neuicons.com](https://neuicons.com).
+
 ```CSS
 <i class="neu-activity"></i>
 ```
