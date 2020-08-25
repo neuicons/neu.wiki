@@ -10,7 +10,7 @@ Neuicons is now available on **[Figma](https://www.figma.com/community/file/8743
 Call the CSS on your `HTML` file using this address.
 
 ```CDN
-https://cdn.jsdelivr.net/npm/neuicons@1.5.5/css/neu.min.css
+https://cdn.jsdelivr.net/npm/neuicons@1.6.0/css/neu.min.css
 ```
 
 ## NPM install
