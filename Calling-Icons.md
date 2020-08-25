@@ -17,7 +17,7 @@ You can change the activity with other icons name.
 
   <title>Neu Test</title>
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/neuicons@1.5.5/css/neu.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/neuicons@1.6.0/css/neu.min.css">
 
   <body>
     <!-- example icon -->
@@ -44,7 +44,7 @@ For example, `neu-factory` it will call the `factory` **Line** style icon on you
 ### Solid
 For the **Solid** style, the name itself for all of the icons are remains the same. The difference is how you call it.
 
-You can just add the `so-` prefix after `neu-`. For example, `neu-so-factory` it will called the `factory` **Solid** style icon on your project.
+You can just add the `so-` prefix after `neu-`. For example, `neu-so-factory` it will call the `factory` **Solid** style icon on your project.
 
 > When you call the icon name the same as the Line one using the prefix `so-` but it does not show up. That means the **Solid** icon style is not available yet at this moment. Feel free to check all of the available icons on the **[Neuicons website](https://neuicons.com)**.
 
@@ -52,10 +52,11 @@ You can just add the `so-` prefix after `neu-`. For example, `neu-so-factory` it
 - Accessibility `23 icons`
 - Animal `25 icons`
 - Arrow `30 icons`
+- Brand `26 icons`
 - Building `38 icons`
-- Business and Finance `50 icons`
+- Business and Finance `90 icons`
 - Design `89 icons`
-- Development `30 icons`
+- Development `48 icons`
 - Ecommerce `25 icons`
 - Emoji `20 icons` 
 - Fashion `45 icons`
