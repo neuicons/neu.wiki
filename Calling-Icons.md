@@ -17,7 +17,7 @@ You can change the activity with other icons name.
 
   <title>Neu Test</title>
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/neuicons@1.7.0/css/neu.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/neuicons/css/neu.min.css">
 
   <body>
     <!-- example icon -->
