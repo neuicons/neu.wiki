@@ -17,7 +17,7 @@ You can change the activity with other icons name.
 
   <title>Neu Test</title>
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/neuicons@1.6.0/css/neu.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/neuicons@1.7.0/css/neu.min.css">
 
   <body>
     <!-- example icon -->
@@ -52,15 +52,15 @@ You can just add the `so-` prefix after `neu-`. For example, `neu-so-factory` it
 - Accessibility `23 icons`
 - Animal `25 icons`
 - Arrow `30 icons`
-- Brand `26 icons`
+- Brand `31 icons`
 - Building `38 icons`
 - Business and Finance `90 icons`
 - Design `89 icons`
 - Development `48 icons`
-- Ecommerce `25 icons`
+- Ecommerce `46 icons`
 - Emoji `20 icons` 
-- Fashion `45 icons`
-- File `25 icons`
+- Fashion `85 icons`
+- File `48 icons`
 - Food `30 icons`
 - Furniture `25 icons`
 - Game `25 icons`
