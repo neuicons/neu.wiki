@@ -61,9 +61,9 @@ You can just add the `so-` prefix after `neu-`. For example, `neu-so-factory` it
 - Emoji `20 icons` 
 - Fashion `85 icons`
 - File `48 icons`
-- Food `30 icons`
-- Furniture `25 icons`
-- Game `25 icons`
+- Food `57 icons`
+- Furniture `50 icons`
+- Game `48 icons`
 - Gesture `20 icons`
 - Holiday `30 icons`
 - Interface `200 icons`
