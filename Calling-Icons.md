@@ -64,8 +64,8 @@ You can just add the `so-` prefix after `neu-`. For example, `neu-so-factory` it
 - Food `57 icons`
 - Furniture `50 icons`
 - Game `48 icons`
-- Gesture `20 icons`
-- Holiday `30 icons`
+- Gesture `32 icons`
+- Holiday `55 icons`
 - Interface `200 icons`
 - Kitchen `30 icons`
 - Medical `35 icons`
